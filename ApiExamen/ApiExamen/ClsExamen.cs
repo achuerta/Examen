@@ -14,6 +14,12 @@ public class ClsExamen(int opcion)
 
     public async Task<ActionResponse<string>> AgregarExamen(Examen examen)
     {
+        ActionResponse<string> actionResponse = new ActionResponse<string>
+        {
+            WasSuccess = false,
+            Message = string.Empty,
+            Result  = null
+        };
         if (_opcion == 1)
         {
             try
@@ -26,12 +32,20 @@ public class ClsExamen(int opcion)
                 var parms = new SqlParameter[]
                 {
                         new("@Nombre",value : examen.Nombre),
-                        new("@Descipcion",value : examen.Descripcion)
+                        new("@Descripcion",value : examen.Descripcion)
                 };
 
                 cmd.Parameters.AddRange(parms);
 
-                var response = cmd.ExecuteNonQuery();
+                var execute = cmd.ExecuteNonQuery();
+                if (execute > 0)
+                {
+                    actionResponse = new ActionResponse<string>
+                    {
+                        WasSuccess = true,
+                        Result = "Datos guardados correctamente"
+                    };
+                }
             }
             catch (Exception ex)
             {
@@ -45,11 +59,26 @@ public class ClsExamen(int opcion)
             {
                 string jsonString = JsonSerializer.Serialize(examen);
                 var content = new StringContent(jsonString, System.Text.Encoding.UTF8, "application/json");
+                HttpResponseMessage responseHttp = await client.PostAsync($"{ApiHost}/examen", content);
+                if (responseHttp.IsSuccessStatusCode)
+                {
+                    var json = await responseHttp.Content.ReadAsStringAsync();
+                    var opciones = new JsonSerializerOptions
+                    {
+                        PropertyNameCaseInsensitive = true
+                    };
+                    var apiData = JsonSerializer.Deserialize<ActionResponse<string>>(json, opciones);
 
-                HttpResponseMessage response = await client.PostAsync($"{ApiHost}/examen", content);
-                response.EnsureSuccessStatusCode();
+                    if (apiData != null)
+                    {
+                        actionResponse = apiData;
+                    }
+                }
+                else
+                {
+                    actionResponse.Message = $"Error API: {responseHttp.StatusCode}";
+                }
 
-                string responseBody = await response.Content.ReadAsStringAsync();
             }
             catch (HttpRequestException ex)
             {
@@ -57,10 +86,16 @@ public class ClsExamen(int opcion)
             }
         }
 
-        return new ActionResponse<string> { WasSuccess = true, Result = "Datos guardados correctamente" };
+        return actionResponse!;
     }
-    public async Task<ActionResponse<bool>> ActualizarExamen(Examen examen)
+    public async Task<ActionResponse<string>> ActualizarExamen(Examen examen)
     {
+        ActionResponse<string> actionResponse = new()
+        {
+            WasSuccess = false,
+            Message = string.Empty,
+            Result = null
+        };
         if (_opcion == 1)
         {
             try
@@ -74,16 +109,25 @@ public class ClsExamen(int opcion)
                 {
                             new ("@idExamen",value : examen.IdExamen),
                             new ("@Nombre",value : examen.Nombre),
-                            new ("@Descipcion",value : examen.Descripcion)
+                            new ("@Descripcion",value : examen.Descripcion)
                 };
 
                 cmd.Parameters.AddRange(parms);
 
-                var response = cmd.ExecuteNonQuery();
+                var responseBD = cmd.ExecuteNonQuery();
+                if (responseBD > 0)
+                {
+                     actionResponse = new ActionResponse<string>
+                    {
+                        WasSuccess = true,
+                        Message = string.Empty,
+                        Result = "Datos Actualizados Correctamente"
+                    };
+                }
             }
             catch (Exception ex)
             {
-                return new ActionResponse<bool> { WasSuccess = false, Message = ex.Message };
+                return new ActionResponse<string> { WasSuccess = false, Message = ex.Message };
             }
         }
         if (_opcion == 2)
@@ -93,22 +137,43 @@ public class ClsExamen(int opcion)
             {
                 string jsonString = JsonSerializer.Serialize(examen);
                 var content = new StringContent(jsonString, System.Text.Encoding.UTF8, "application/json");
+                HttpResponseMessage responseHttp = await client.PutAsync($"{ApiHost}/examen", content);
 
-                HttpResponseMessage response = await client.PutAsync($"{ApiHost}/examen", content);
-                response.EnsureSuccessStatusCode();
+                if (responseHttp.IsSuccessStatusCode)
+                {
+                    var json = await responseHttp.Content.ReadAsStringAsync();
+                    var opciones = new JsonSerializerOptions
+                    {
+                        PropertyNameCaseInsensitive = true
+                    };
+                    var apiData = JsonSerializer.Deserialize<ActionResponse<string>>(json, opciones);
 
-                string responseBody = await response.Content.ReadAsStringAsync();
+                    if (apiData != null)
+                    {
+                        actionResponse = apiData;
+                    }
+                }
+                else
+                {
+                    actionResponse.Message = $"Error API: {responseHttp.StatusCode}";
+                }
             }
             catch (HttpRequestException ex)
             {
-                return new ActionResponse<bool> { WasSuccess = false, Message = ex.Message };
+                return new ActionResponse<string> { WasSuccess = false, Message = ex.Message };
             }
         }
 
-        return new ActionResponse<bool> { WasSuccess = true, Result = true };
+        return actionResponse!;
     }
-    public async Task<ActionResponse<bool>> EliminarExamen(int IdExamen)
+    public async Task<ActionResponse<string>> EliminarExamen(int IdExamen)
     {
+        ActionResponse<string> actionResponse = new()
+        {
+            WasSuccess = false,
+            Message = string.Empty,
+            Result = null
+        };
         if (_opcion == 1)
         {
             try
@@ -120,16 +185,25 @@ public class ClsExamen(int opcion)
 
                 var parms = new SqlParameter[1]
                 {
-                            new("@idExamen",value : IdExamen)
+                    new("@idExamen",value : IdExamen)
                 };
 
                 cmd.Parameters.AddRange(parms);
 
-                var response = cmd.ExecuteNonQuery();
+                var responseBD = cmd.ExecuteNonQuery();
+                if (responseBD > 0)
+                {
+                    actionResponse = new ActionResponse<string>
+                    {
+                        WasSuccess = true,
+                        Message = string.Empty,
+                        Result = "Datos Eliminados Correctamente"
+                    };
+                }
             }
             catch (Exception ex)
             {
-                return new ActionResponse<bool> { WasSuccess = false, Message = ex.Message };
+                return new ActionResponse<string> { WasSuccess = false, Message = ex.Message };
             }
         }
         if (_opcion == 2)
@@ -137,20 +211,33 @@ public class ClsExamen(int opcion)
             using HttpClient client = new();
             try
             {
+                HttpResponseMessage responseHttp = await client.DeleteAsync($"{ApiHost}/examen/{IdExamen}");
+                if (responseHttp.IsSuccessStatusCode)
+                {
+                    var json = await responseHttp.Content.ReadAsStringAsync();
+                    var opciones = new JsonSerializerOptions
+                    {
+                        PropertyNameCaseInsensitive = true
+                    };
+                    var apiData = JsonSerializer.Deserialize<ActionResponse<string>>(json, opciones);
 
-
-                HttpResponseMessage response = await client.DeleteAsync($"{ApiHost}/examen/{IdExamen}");
-                response.EnsureSuccessStatusCode();
-
-                string responseBody = await response.Content.ReadAsStringAsync();
+                    if (apiData != null)
+                    {
+                        actionResponse = apiData;
+                    }
+                }
+                else
+                {
+                    actionResponse.Message = $"Error API: {responseHttp.StatusCode}";
+                }
             }
             catch (HttpRequestException ex)
             {
-                return new ActionResponse<bool> { WasSuccess = false, Message = ex.Message };
+                return new ActionResponse<string> { WasSuccess = false, Message = ex.Message };
             }
         }
 
-        return new ActionResponse<bool> { WasSuccess = true, Result = true };
+        return actionResponse!;
     }
     public async Task<ActionResponse<List<Examen>>> ConsultarExamen(Examen examen)
     {
@@ -205,4 +292,82 @@ public class ClsExamen(int opcion)
         return new ActionResponse<List<Examen>> { WasSuccess = true, Result = examenes };
 
     }
+    public async Task<ActionResponse<List<Examen>>> ConsultarTodos()
+    {
+        ActionResponse<List<Examen>> actionResponse = new()
+        {
+            WasSuccess = false,
+            Message = string.Empty,
+            Result = null
+        };
+
+        List<Examen> examenes = [];
+        if (_opcion == 1)
+        {
+            try
+            {
+                using SqlConnection con = new(cadenaConexion);
+                con.Open();
+                using SqlCommand cmd = new("spConsultar", con);
+                cmd.CommandType = CommandType.StoredProcedure;
+                
+                using SqlDataReader reader = cmd.ExecuteReader();
+                while (reader.Read())
+                {
+                    examenes.Add(new Examen()
+                    {
+                        IdExamen = int.Parse(reader["Id"].ToString()!),
+                        Nombre = reader["Nombre"].ToString()!,
+                        Descripcion = reader["Nombre"].ToString()!,
+                    });
+                }
+
+                actionResponse = new ActionResponse<List<Examen>>
+                {
+                    WasSuccess = true,
+                    Result = examenes
+                };
+            }
+            catch (Exception ex)
+            {
+                return new ActionResponse<List<Examen>> { WasSuccess = false, Message = ex.Message };
+            }
+        }
+        if (_opcion == 2)
+        {
+            using HttpClient client = new();
+            try
+            {
+                HttpResponseMessage responseHttp = await client.GetAsync($"{ApiHost}/examen");
+
+                if (responseHttp.IsSuccessStatusCode)
+                {
+                    var json = await responseHttp.Content.ReadAsStringAsync();
+
+                    var opciones = new JsonSerializerOptions
+                    {
+                        PropertyNameCaseInsensitive = true
+                    };
+
+                    var apiData = JsonSerializer.Deserialize<ActionResponse<List<Examen>>>(json, opciones);
+
+                    if (apiData != null)
+                    {
+                        actionResponse = apiData;
+                    }
+                }
+                else
+                {
+                    actionResponse.Message = $"Error API: {responseHttp.StatusCode}";
+                }
+            }
+            catch (HttpRequestException ex)
+            {
+                return new ActionResponse<List<Examen>> { WasSuccess = false, Message = ex.Message };
+            }
+        }
+        return actionResponse!;
+
+    }
+
 }

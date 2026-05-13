@@ -3,12 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{2406E1B8-5888-4267-B511-C00BE9B588BF}|ExamenView\\ExamenView.csproj|c:\\users\\noreyes\\source\\repos\\wsapiexamen\\examenview\\views\\frmnuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2406E1B8-5888-4267-B511-C00BE9B588BF}|ExamenView\\ExamenView.csproj|solutionrelative:examenview\\views\\frmnuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2406E1B8-5888-4267-B511-C00BE9B588BF}|ExamenView\\ExamenView.csproj|c:\\users\\noreyes\\source\\repos\\wsapiexamen\\examenview\\views\\frmnuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2406E1B8-5888-4267-B511-C00BE9B588BF}|ExamenView\\ExamenView.csproj|solutionrelative:examenview\\views\\frmnuevo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2406E1B8-5888-4267-B511-C00BE9B588BF}|ExamenView\\ExamenView.csproj|c:\\users\\noreyes\\source\\repos\\wsapiexamen\\examenview\\views\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2406E1B8-5888-4267-B511-C00BE9B588BF}|ExamenView\\ExamenView.csproj|solutionrelative:examenview\\views\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23EEA80C-C4F7-C70B-D66F-6B1158B3AC6D}|WsApiExamen\\WsApiExamen.csproj|c:\\users\\noreyes\\source\\repos\\wsapiexamen\\wsapiexamen\\controllers\\examencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23EEA80C-C4F7-C70B-D66F-6B1158B3AC6D}|WsApiExamen\\WsApiExamen.csproj|solutionrelative:wsapiexamen\\controllers\\examencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{EAD1B5EE-2AF0-4E67-8108-58969D3FEB11}|ApiExamen\\ApiExamen.csproj|c:\\users\\noreyes\\source\\repos\\wsapiexamen\\apiexamen\\clsexamen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EAD1B5EE-2AF0-4E67-8108-58969D3FEB11}|ApiExamen\\ApiExamen.csproj|solutionrelative:apiexamen\\clsexamen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{23EEA80C-C4F7-C70B-D66F-6B1158B3AC6D}|WsApiExamen\\WsApiExamen.csproj|c:\\users\\noreyes\\source\\repos\\wsapiexamen\\wsapiexamen\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{23EEA80C-C4F7-C70B-D66F-6B1158B3AC6D}|WsApiExamen\\WsApiExamen.csproj|solutionrelative:wsapiexamen\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{2406E1B8-5888-4267-B511-C00BE9B588BF}|ExamenView\\ExamenView.csproj|c:\\users\\noreyes\\source\\repos\\wsapiexamen\\examenview\\views\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2406E1B8-5888-4267-B511-C00BE9B588BF}|ExamenView\\ExamenView.csproj|solutionrelative:examenview\\views\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 321,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,29 +54,79 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\WsApiExamen\\appsettings.json",
-              "RelativeDocumentMoniker": "WsApiExamen\\appsettings.json",
-              "ToolTip": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\WsApiExamen\\appsettings.json",
-              "RelativeToolTip": "WsApiExamen\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAB/AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-05-13T19:29:56.727Z",
+              "DocumentIndex": 3,
+              "Title": "ExamenController.cs",
+              "DocumentMoniker": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\WsApiExamen\\Controllers\\ExamenController.cs",
+              "RelativeDocumentMoniker": "WsApiExamen\\Controllers\\ExamenController.cs",
+              "ToolTip": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\WsApiExamen\\Controllers\\ExamenController.cs",
+              "RelativeToolTip": "WsApiExamen\\Controllers\\ExamenController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAQwGkAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T23:39:07.121Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "ClsExamen.cs",
               "DocumentMoniker": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\ApiExamen\\ClsExamen.cs",
               "RelativeDocumentMoniker": "ApiExamen\\ClsExamen.cs",
               "ToolTip": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\ApiExamen\\ClsExamen.cs",
               "RelativeToolTip": "ApiExamen\\ClsExamen.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAowJkAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-13T19:29:39.949Z",
+              "WhenOpened": "2026-05-13T21:50:37.854Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmNuevo.cs",
+              "DocumentMoniker": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\ExamenView\\Views\\frmNuevo.cs",
+              "RelativeDocumentMoniker": "ExamenView\\Views\\frmNuevo.cs",
+              "ToolTip": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\ExamenView\\Views\\frmNuevo.cs",
+              "RelativeToolTip": "ExamenView\\Views\\frmNuevo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T21:40:58.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\ExamenView\\Views\\frmPrincipal.cs",
+              "RelativeDocumentMoniker": "ExamenView\\Views\\frmPrincipal.cs",
+              "ToolTip": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\ExamenView\\Views\\frmPrincipal.cs",
+              "RelativeToolTip": "ExamenView\\Views\\frmPrincipal.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIA0wB0AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T21:37:28.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\ExamenView\\Views\\frmPrincipal.cs",
+              "RelativeDocumentMoniker": "ExamenView\\Views\\frmPrincipal.cs",
+              "ToolTip": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\ExamenView\\Views\\frmPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ExamenView\\Views\\frmPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T21:37:26.643Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmNuevo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\ExamenView\\Views\\frmNuevo.cs",
+              "RelativeDocumentMoniker": "ExamenView\\Views\\frmNuevo.cs",
+              "ToolTip": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\ExamenView\\Views\\frmNuevo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ExamenView\\Views\\frmNuevo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T21:37:25.095Z",
+              "EditorCaption": " [Dise\u00F1o]"
             }
           ]
         },

@@ -84,7 +84,7 @@ public class ExamenController(DataContext context) : ControllerBase
         return Ok(new ActionResponse<string> { WasSuccess = true, Result = "Datos guardados correctamente" });
     }
     [HttpPut]
-    public async Task<ActionResult<ActionResponse<bool>>> PutAsync([FromBody] Examen examen)
+    public async Task<ActionResult<ActionResponse<string>>> PutAsync([FromBody] Examen examen)
     {
         var examendb = await _context.tblExamen.FindAsync(examen.IdExamen);
         if (examendb is null)
@@ -103,10 +103,10 @@ public class ExamenController(DataContext context) : ControllerBase
             return BadRequest(new ActionResponse<Examen> { WasSuccess = false, Message = $"Error {ex.Message}", Result = null });
         }
 
-        return Ok(new ActionResponse<bool> { WasSuccess = true, Result = true });
+        return Ok(new ActionResponse<string> { WasSuccess = true, Result = "Registro Actualizado Correctamente" });
     }
     [HttpDelete("{id}")]
-    public async Task<ActionResult<ActionResponse<bool>>> DeteleteAsync(int id)
+    public async Task<ActionResult<ActionResponse<string>>> DeteleteAsync(int id)
     {
         var examen = await _context.tblExamen.FindAsync(id);
         if (examen is null)
@@ -118,7 +118,7 @@ public class ExamenController(DataContext context) : ControllerBase
         try
         {
             await _context.SaveChangesAsync();
-            return Ok(new ActionResponse<bool> { WasSuccess = true, Result = true });
+            return Ok(new ActionResponse<string> { WasSuccess = true, Result = "Registro Eliminado Correctamente" });
         }
         catch (DbUpdateException ex)
         {

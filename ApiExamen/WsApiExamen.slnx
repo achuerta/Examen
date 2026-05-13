@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="ApiExamen/ApiExamen.csproj" Id="ead1b5ee-2af0-4e67-8108-58969d3feb11" />
+  <Project Path="ExamenView/ExamenView.csproj" Id="2406e1b8-5888-4267-b511-c00be9b588bf" />
   <Project Path="Shared/Shared.csproj" Id="214c4ffb-bbdd-466e-b8b4-8799dbb4f098" />
   <Project Path="WsApiExamen/WsApiExamen.csproj" />
 </Solution>

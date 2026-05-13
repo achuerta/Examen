@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "WsApiExamen\\WsApiExamen.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ExamenView\\ExamenView.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
