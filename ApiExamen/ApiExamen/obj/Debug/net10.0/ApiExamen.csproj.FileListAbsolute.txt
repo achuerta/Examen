@@ -1,0 +1,15 @@
+C:\Users\noreyes\source\repos\WsApiExamen\ApiExamen\obj\Debug\net10.0\ApiExamen.csproj.AssemblyReference.cache
+C:\Users\noreyes\source\repos\WsApiExamen\ApiExamen\obj\Debug\net10.0\ApiExamen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\noreyes\source\repos\WsApiExamen\ApiExamen\obj\Debug\net10.0\ApiExamen.AssemblyInfoInputs.cache
+C:\Users\noreyes\source\repos\WsApiExamen\ApiExamen\obj\Debug\net10.0\ApiExamen.AssemblyInfo.cs
+C:\Users\noreyes\source\repos\WsApiExamen\ApiExamen\obj\Debug\net10.0\ApiExamen.csproj.CoreCompileInputs.cache
+C:\Users\noreyes\source\repos\WsApiExamen\ApiExamen\bin\Debug\net10.0\ApiExamen.deps.json
+C:\Users\noreyes\source\repos\WsApiExamen\ApiExamen\bin\Debug\net10.0\ApiExamen.dll
+C:\Users\noreyes\source\repos\WsApiExamen\ApiExamen\bin\Debug\net10.0\ApiExamen.pdb
+C:\Users\noreyes\source\repos\WsApiExamen\ApiExamen\bin\Debug\net10.0\Shared.dll
+C:\Users\noreyes\source\repos\WsApiExamen\ApiExamen\bin\Debug\net10.0\Shared.pdb
+C:\Users\noreyes\source\repos\WsApiExamen\ApiExamen\obj\Debug\net10.0\ApiExamen.csproj.Up2Date
+C:\Users\noreyes\source\repos\WsApiExamen\ApiExamen\obj\Debug\net10.0\ApiExamen.dll
+C:\Users\noreyes\source\repos\WsApiExamen\ApiExamen\obj\Debug\net10.0\refint\ApiExamen.dll
+C:\Users\noreyes\source\repos\WsApiExamen\ApiExamen\obj\Debug\net10.0\ApiExamen.pdb
+C:\Users\noreyes\source\repos\WsApiExamen\ApiExamen\obj\Debug\net10.0\ref\ApiExamen.dll

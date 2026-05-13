@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EAD1B5EE-2AF0-4E67-8108-58969D3FEB11}|ApiExamen\\ApiExamen.csproj|c:\\users\\noreyes\\source\\repos\\wsapiexamen\\apiexamen\\clsexamen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAD1B5EE-2AF0-4E67-8108-58969D3FEB11}|ApiExamen\\ApiExamen.csproj|solutionrelative:apiexamen\\clsexamen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23EEA80C-C4F7-C70B-D66F-6B1158B3AC6D}|WsApiExamen\\WsApiExamen.csproj|c:\\users\\noreyes\\source\\repos\\wsapiexamen\\wsapiexamen\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{23EEA80C-C4F7-C70B-D66F-6B1158B3AC6D}|WsApiExamen\\WsApiExamen.csproj|solutionrelative:wsapiexamen\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 321,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{be4d7042-ba3f-11d2-840e-00c04f9902c1}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\WsApiExamen\\appsettings.json",
+              "RelativeDocumentMoniker": "WsApiExamen\\appsettings.json",
+              "ToolTip": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\WsApiExamen\\appsettings.json",
+              "RelativeToolTip": "WsApiExamen\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAB/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-13T19:29:56.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClsExamen.cs",
+              "DocumentMoniker": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\ApiExamen\\ClsExamen.cs",
+              "RelativeDocumentMoniker": "ApiExamen\\ClsExamen.cs",
+              "ToolTip": "C:\\Users\\noreyes\\source\\repos\\WsApiExamen\\ApiExamen\\ClsExamen.cs",
+              "RelativeToolTip": "ApiExamen\\ClsExamen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T19:29:39.949Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 470,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
